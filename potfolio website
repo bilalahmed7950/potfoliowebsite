@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muhammad Bilal - Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    height: 300px;
+  }
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#0d1b24;
+  color:#fff;
+  overflow-x:hidden;
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:25px 0;
+  position:relative;
+}
+
+.logo{
+  font-size:20px;
+  font-weight:600;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.nav-links li{
+  cursor:pointer;
+  font-size:14px;
+  opacity:.8;
+  transition:.3s;
+}
+
+.nav-links li:hover{
+  opacity:1;
+  color:#ff6b4a;
+}
+
+.menu-toggle{
+  display:none;
+  font-size:26px;
+  cursor:pointer;
+}
+
+.hero{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:70px 0;
+  gap:40px;
+}
+
+.hero-text{
+  flex:1;
+}
+
+.hero-text h1{
+  font-size:28px;
+  font-weight:500;
+}
+
+.hero-text h2{
+  font-size:48px;
+  margin:10px 0;
+  font-weight:700;
+}
+
+.hero-text h2 span{
+  color:#ff6b4a;
+}
+
+.buttons{
+  margin-top:30px;
+}
+
+.btn{
+  padding:12px 25px;
+  border-radius:6px;
+  border:2px solid #ff6b4a;
+  cursor:pointer;
+  font-weight:500;
+  margin-right:15px;
+  transition:.3s;
+}
+
+.primary{
+  background:#ff6b4a;
+  color:#fff;
+}
+
+.outline{
+  background:transparent;
+  color:#fff;
+}
+
+.btn:hover{
+  transform:translateY(-3px);
+}
+
+
+.hero-image{
+  flex:1;
+  display:flex;
+  justify-content:center;
+  position:relative;
+}
+
+.hero-image img{
+  width:300px;
+  max-width:100%;
+  border-radius:15px;
+  z-index:2;
+}
+
+.circle{
+  position:absolute;
+  width:340px;
+  height:340px;
+  border:15px solid #ff6b4a;
+  border-radius:50%;
+  top:0;
+  z-index:1;
+}
+
+.skills{
+  background:#111f2b;
+  padding:20px 0;
+}
+
+.skills ul{
+  display:flex;
+  justify-content:space-between;
+  list-style:none;
+  flex-wrap:wrap;
+  gap:20px;
+  opacity:.7;
+  font-size:14px;
+}
+
+.about{
+  display:flex;
+  justify-content:space-between;
+  gap:50px;
+  padding:90px 0;
+}
+
+.about-left{
+  flex:1;
+}
+
+.service{
+  display:flex;
+  align-items:center;
+  margin-bottom:30px;
+}
+
+.service-icon{
+  width:40px;
+  height:40px;
+  border:2px solid #ff6b4a;
+  border-radius:50%;
+  margin-right:15px;
+}
+
+.about-right{
+  flex:1.5;
+}
+
+.about-right h2{
+  font-size:38px;
+  margin-bottom:20px;
+}
+
+.about-right p{
+  opacity:.8;
+  line-height:1.6;
+}
+
+.stats{
+  display:flex;
+  gap:40px;
+  margin-top:30px;
+  flex-wrap:wrap;
+}
+
+.stat h3{
+  color:#ff6b4a;
+  font-size:28px;
+}
+
+@media(max-width:992px){
+  .hero{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .circle{
+    width:280px;
+    height:280px;
+  }
+
+  .about{
+    flex-direction:column;
+  }
+
+  .about-right{
+    text-align:center;
+  }
+
+  .stats{
+    justify-content:center;
+  }
+}
+
+@media(max-width:768px){
+
+  .nav-links{
+    position:absolute;
+    right:0;
+    top:70px;
+    background:#111f2b;
+    flex-direction:column;
+    width:200px;
+    padding:20px;
+    display:none;
+  }
+
+  .nav-links.active{
+    display:flex;
+  }
+
+  .menu-toggle{
+    display:block;
+  }
+
+  .hero-text h2{
+    font-size:36px;
+  }
+
+  .skills ul{
+    justify-content:center;
+  }
+
+  .buttons{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+  }
+
+  .btn{
+    margin-right:0;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <nav>
+    <div class="logo">Potfolio</div>
+    <ul class="nav-links" id="navLinks">
+      <li>Home</li>
+      <li>About</li>
+      <li>Projects</li>
+      <li>Contacts</li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello.</h1>
+      <h2>I'm Bilal<br><span>Software Developer</span></h2>
+      <div class="buttons">
+        <button class="btn primary">Got a project?</button>
+        <button class="btn outline"><a href="" resume</a></button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="circle"></div>
+      <img src="https://via.placeholder.com/300x380">
+    </div>
+  </section>
+
+</div>
+
+<section class="skills">
+  <div class="container">
+    <ul>
+      <li>HTML5</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>Git</li>
+      <li>Github</li>
+    </ul>
+  </div>
+</section>
+
+<div class="container">
+
+  <section class="about">
+    <div class="about-left">
+      <div class="service">
+        <div class="service-icon"></div>
+        <p>Website Development</p>
+      </div>
+      <div class="service">
+        <div class="service-icon"></div>
+        <p>App Development</p>
+      </div>
+      <div class="service">
+        <div class="service-icon"></div>
+        <p>Website Hosting</p>
+      </div>
+    </div>
+
+    <div class="about-right">
+      <h2>About me</h2>
+      <p>
+        I started my software journey from photography. Through that,
+        I learned to love the process of creating from scratch.
+        Since then, this has led me to software development.
+      </p>
+
+      <div class="stats">
+        <div class="stat">
+          <h3>120+</h3>
+          <p>Completed Projects</p>
+        </div>
+        <div class="stat">
+          <h3>95%</h3>
+          <p>Client Satisfaction</p>
+        </div>
+        <div class="stat">
+          <h3>4+</h3>
+          <p>Month of Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+
+</body>
+</html>
